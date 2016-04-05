@@ -8,14 +8,14 @@ Please check out the [NuGet packages](https://www.nuget.org/packages/JumboExcel/
 [![Build Status](https://travis-ci.org/george-polevoy/JumboExcel.svg?branch=develop)](https://travis-ci.org/george-polevoy/JumboExcel)
 
 ## Release roadmap
--v1.0.1 is available. It's production tested with .xsls documents compatible with Microsoft Excel 2010.
--v1.0.2 is planning to be released in April 2016. It will have few breaking changes in the API. In v1.02 we are going to tighten up API contracts, so probably some optional parameters to constructors will require explicit default values from the client.
+* v1.0.1 is available. It's production tested with .xsls documents compatible with Microsoft Excel 2010.
+* v1.0.2 is planning to be released in April 2016. It will have few breaking changes in the API. In v1.0.2 we are going to tighten up API contracts, so probably some optional parameters to constructors will require explicit default values from the client.
 
 ## API design principles
 Jumbo Excel library is designed to the twofold performance principle:
 Do the big thing with a single stomp.
 
-This apparent simplicity is achieved with internal sophistication. You will be surprised to few hundred thousands of cells written to disk in subsecond or a 20 million cells document written without an out of memory exception.
+This apparent simplicity is achieved with internal sophistication. You will be surprised to few hundred thousands of cells written to disk in subsecond or a 20 million cells document written without the infamous out of memory exception.
 
 One principle is immutability and transiency of elements. Nothing is hanging in caches upon operation. There are no static fields in library classes.
 
