@@ -5,7 +5,11 @@ Please check out the [NuGet packages](https://www.nuget.org/packages/JumboExcel/
 
 ## Build status
 ### Development branch
+Travis
 [![Build Status](https://travis-ci.org/george-polevoy/JumboExcel.svg?branch=develop)](https://travis-ci.org/george-polevoy/JumboExcel)
+
+Appveyor
+[![Build status](https://ci.appveyor.com/api/projects/status/660an5g49af350r6?svg=true)](https://ci.appveyor.com/project/george-polevoy/jumboexcel-s6b3d)
 
 ## Release roadmap
 * v1.0.1 is available. It's production tested with .xsls documents compatible with Microsoft Excel 2010.
