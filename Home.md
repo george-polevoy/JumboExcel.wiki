@@ -1,4 +1,17 @@
-Welcome to the JumboExcel wiki!
+# JumboExcel - Performant and easy to use OpenXml export framework for .NET #
+
+## Core features ##
+Uses only managed NET components.
+
+Optimized for heavy-load server environments.
+
+Thread safe, single export operation per thread (progressive version requires external synchronization per document).
+
+Lazy evaluation over an IEnumerable allows for exporting huge Excel tables (tens of millions of rows) in a server environment without accumulating memory overhead.
+
+Minimalistic API - single line can be used to generate entire Excel table from IEnumerable.
+
+Supports basic formatting and outlining.
 
 ## NuGet
 Please check out the [NuGet packages](https://www.nuget.org/packages/JumboExcel/).
