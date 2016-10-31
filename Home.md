@@ -26,7 +26,7 @@ Appveyor
 
 ## Release roadmap
 * v1.0.1 is available. It's production tested with .xsls documents compatible with Microsoft Excel 2010.
-* v1.0.2 is planning to be released in April 2016. It will have few breaking changes in the API. In v1.0.2 we are going to tighten up API contracts, so probably some optional parameters to constructors will require explicit default values from the client.
+* v1.0.2 It will have few breaking changes in the API. In v1.0.2 we are going to tighten up API contracts, so probably some optional parameters to constructors will require explicit default values from the client.
 
 ## API design principles
 Jumbo Excel library is designed to the twofold performance principle:
